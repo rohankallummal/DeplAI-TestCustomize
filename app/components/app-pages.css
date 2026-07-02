@@ -1,0 +1,136 @@
+/* Shared helpers for the simpler inner pages.
+   Relies on the design tokens + fonts declared in settings.css. */
+
+.ap-page {
+  max-width: 1080px;
+  margin: 0 auto;
+  animation: st-fadeIn 0.35s ease both;
+}
+
+.ap-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Metric tiles */
+.ap-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.ap-metric {
+  background: var(--st-card);
+  border: 1px solid var(--st-border);
+  border-radius: 14px;
+  padding: 20px;
+  transition: border-color 0.2s;
+}
+.ap-metric:hover { border-color: var(--st-border-accent); }
+
+.ap-metric-label {
+  font-size: 12px;
+  color: var(--st-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.ap-metric-value {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 28px;
+  letter-spacing: -0.5px;
+  margin: 10px 0 4px;
+}
+.ap-metric-trend { font-size: 12px; font-weight: 600; }
+.ap-metric-trend.up { color: var(--st-success); }
+.ap-metric-trend.down { color: var(--st-danger); }
+
+/* Cards grid (integrations, help topics) */
+.ap-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+.ap-card {
+  background: var(--st-card);
+  border: 1px solid var(--st-border);
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.2s;
+}
+.ap-card:hover { border-color: var(--st-border-accent); }
+.ap-card-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+.ap-card-title {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+}
+.ap-card-desc {
+  font-size: 12px;
+  color: var(--st-muted);
+  line-height: 1.5;
+  flex: 1;
+}
+
+/* Status / state badges */
+.ap-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  align-self: flex-start;
+}
+.ap-badge .ap-dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.ap-badge.on { background: rgba(46, 255, 154, 0.12); color: var(--st-success); }
+.ap-badge.off { background: rgba(255, 255, 255, 0.05); color: var(--st-muted); }
+.ap-badge.warn { background: rgba(255, 181, 71, 0.12); color: var(--st-warning); }
+.ap-badge.bad { background: rgba(255, 77, 106, 0.12); color: var(--st-danger); }
+
+/* Simple list rows */
+.ap-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+.ap-row:last-child { border-bottom: none; }
+.ap-row-main { flex: 1; min-width: 0; }
+.ap-row-title { font-size: 14px; font-weight: 600; color: var(--st-fg); margin-bottom: 2px; }
+.ap-row-meta { font-size: 12px; color: var(--st-muted); }
+.ap-row-value {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  color: var(--st-fg);
+  font-weight: 600;
+}
+
+.ap-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--st-fg);
+  cursor: pointer;
+}
+.ap-checkbox input { accent-color: var(--st-accent); width: 16px; height: 16px; }

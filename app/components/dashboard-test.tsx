@@ -74,7 +74,13 @@ const navItems2 = [
 ];
 
 const navRoutes: Record<string, string> = {
+  Analytics: "/analytics",
+  Deploys: "/deploy",
+  Integrations: "/integration",
+  Monitoring: "/monitoring",
+  Databases: "/databases",
   Settings: "/settings",
+  "Help & Docs": "/help",
 };
 
 export default function DashboardTest() {

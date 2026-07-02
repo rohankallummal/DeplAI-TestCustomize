@@ -6,16 +6,16 @@ import "./settings.css";
 
 const sidebarPlatformNav = [
   { icon: "\u25C9", label: "Overview", route: "/dashboard" },
-  { icon: "\u25C8", label: "Analytics", route: "/dashboard" },
-  { icon: "\u25B2", label: "Deploys", badge: "3", route: "/dashboard" },
-  { icon: "\u25C6", label: "Integrations", route: "/dashboard" },
-  { icon: "\u25CE", label: "Monitoring", route: "/dashboard" },
-  { icon: "\u25A1", label: "Databases", route: "/dashboard" },
+  { icon: "\u25C8", label: "Analytics", route: "/analytics" },
+  { icon: "\u25B2", label: "Deploys", badge: "3", route: "/deploy" },
+  { icon: "\u25C6", label: "Integrations", route: "/integration" },
+  { icon: "\u25CE", label: "Monitoring", route: "/monitoring" },
+  { icon: "\u25A1", label: "Databases", route: "/databases" },
 ];
 
 const sidebarAccountNav = [
   { icon: "\u2699", label: "Settings", route: "/settings" },
-  { icon: "?", label: "Help & Docs", route: "/dashboard" },
+  { icon: "?", label: "Help & Docs", route: "/help" },
 ];
 
 const settingsTabs = ["Profile", "Account", "Notifications", "API Keys", "Security", "Danger Zone"];
