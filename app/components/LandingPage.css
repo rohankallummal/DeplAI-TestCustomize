@@ -1,11 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;1,400&display=swap');
 
 :root {
-  --bg: #0a0a0c;
+  --bg: #000000;
   --fg: #f0ece4;
   --accent: #c8ff2e;
   --muted: #6b6b78;
-  --card-bg: #131318;
+  --card-bg: #0f0f12;
   --card-border: #1e1e26;
 }
 
@@ -37,7 +37,7 @@ html[data-scroll-behavior="smooth"] {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(10, 10, 12, 0.85);
+  background: rgba(0, 0, 0, 0.85);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--card-border);
 }

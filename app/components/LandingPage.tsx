@@ -77,8 +77,7 @@ export default function LandingPage() {
             Now in public beta
           </div>
           <h1>
-            Ship faster.<br />
-            <span className="accent">Scale smarter.</span>
+            Customization Demo
           </h1>
           <p>
             The modern platform for teams that build. From prototype to production in record time — with tools that grow alongside you.
